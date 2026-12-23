@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T04:03:21.522551+00:00",
+  "ultima_actualizacion": "2026-12-23T03:30:42.377852+00:00",
   "empresas": [
     {
       "ticker": "AAPL",
@@ -1978,19 +1978,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 342.010009765625,
+          "precio_predicho": 341.54798792348396,
+          "error_pct": 0.13509015202732194,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 341.54798792348396,
         "cambio_diario_pct": -0.13509015202732194,
         "cambio_acumulado_pct": -0.13509015202732194,
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 342.010009765625,
-        "rsi": 49.41674806902722,
+        "rsi": 49.41674806908076,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 4.37317425846698,
         "tendencia_20d_pct": -2.0253171417998255,
@@ -2007,9 +2014,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Normal",
-        "macd_valor": -3.5940112407742504,
+        "macd_valor": -3.594011240732357,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 42.62054393222082,
+        "bollinger_posicion_pct": 42.62054393221647,
         "bollinger_zona": "Neutral"
       }
     },
@@ -3990,19 +3997,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 458.760009765625,
+          "precio_predicho": 457.40513015610935,
+          "error_pct": 0.29533516014350086,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 457.40513015610935,
         "cambio_diario_pct": -0.29533516014350086,
         "cambio_acumulado_pct": -0.29533516014350086,
         "tendencia": "baja"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 458.760009765625,
-        "rsi": 46.089372008540124,
+        "rsi": 46.08937200854013,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 8.63882047262065,
         "tendencia_20d_pct": -6.850759438451777,
@@ -4021,7 +4035,7 @@
         "volumen_estado": "Normal",
         "macd_valor": -17.248992638961965,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 47.33348905106214,
+        "bollinger_posicion_pct": 47.33348905106203,
         "bollinger_zona": "Neutral"
       }
     },
@@ -6002,19 +6016,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 141.44000244140625,
+          "precio_predicho": 140.95402286956812,
+          "error_pct": 0.34359414836651603,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 140.95402286956812,
         "cambio_diario_pct": -0.34359414836651603,
         "cambio_acumulado_pct": -0.34359414836651603,
         "tendencia": "baja"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 141.44000244140625,
-        "rsi": 46.28737170859203,
+        "rsi": 46.28737170859149,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 18.637813280649855,
         "tendencia_20d_pct": -14.167787710788396,
@@ -6031,9 +6052,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -10.564818984213161,
+        "macd_valor": -10.564818984212849,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 52.58630805225146,
+        "bollinger_posicion_pct": 52.58630805225155,
         "bollinger_zona": "Neutral"
       }
     },
@@ -8014,19 +8035,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 290.1600036621094,
+          "precio_predicho": 290.13757388480434,
+          "error_pct": 0.007730140964277999,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 290.13757388480434,
         "cambio_diario_pct": -0.007730140964277999,
         "cambio_acumulado_pct": -0.007730140964277999,
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 290.1600036621094,
-        "rsi": 54.24125555251643,
+        "rsi": 54.24125555243118,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 10.507672456215754,
         "tendencia_20d_pct": 2.9364947128999264,
@@ -8043,9 +8071,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Normal",
-        "macd_valor": -4.458339136892903,
+        "macd_valor": -4.458339136854363,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 73.360308539541,
+        "bollinger_posicion_pct": 73.36030853955238,
         "bollinger_zona": "Resistencia"
       }
     },
@@ -10026,17 +10054,24 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 269.6199951171875,
+          "precio_predicho": 269.6533256800304,
+          "error_pct": 0.012362051571283028,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 269.6533256800304,
         "cambio_diario_pct": 0.012362051571283028,
         "cambio_acumulado_pct": 0.012362051571283028,
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 269.6199951171875,
         "rsi": 60.69240845218215,
         "rsi_estado": "Neutral",
@@ -12038,19 +12073,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 722.489990234375,
+          "precio_predicho": 725.2107470073603,
+          "error_pct": 0.376580549178636,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 725.2107470073603,
         "cambio_diario_pct": 0.376580549178636,
         "cambio_acumulado_pct": 0.376580549178636,
         "tendencia": "sube"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 722.489990234375,
-        "rsi": 66.65212325846522,
+        "rsi": 66.65212325861951,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 9.847658945494487,
         "tendencia_20d_pct": 20.991017722619254,
@@ -12067,9 +12109,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Normal",
-        "macd_valor": 18.660976607870452,
+        "macd_valor": 18.660976608120222,
         "macd_estado": "Alcista",
-        "bollinger_posicion_pct": 100.69090927936021,
+        "bollinger_posicion_pct": 100.69090927939213,
         "bollinger_zona": "Resistencia"
       }
     },
@@ -14050,19 +14092,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 358.0400085449219,
+          "precio_predicho": 358.1257650326985,
+          "error_pct": 0.023951649460946006,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 358.1257650326985,
         "cambio_diario_pct": 0.023951649460946006,
         "cambio_acumulado_pct": 0.023951649460946006,
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 358.0400085449219,
-        "rsi": 50.56127593854613,
+        "rsi": 50.56127593471852,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 12.800480266546396,
         "tendencia_20d_pct": -1.2224924259875178,
@@ -14079,9 +14128,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -9.856492183385853,
+        "macd_valor": -9.856492196053125,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 64.5492981033929,
+        "bollinger_posicion_pct": 64.54929810339618,
         "bollinger_zona": "Neutral"
       }
     },
@@ -16062,17 +16111,24 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 391.5400085449219,
+          "precio_predicho": 390.22543639721465,
+          "error_pct": 0.33574401568630546,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 390.22543639721465,
         "cambio_diario_pct": -0.33574401568630546,
         "cambio_acumulado_pct": -0.33574401568630546,
         "tendencia": "baja"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 391.5400085449219,
         "rsi": 54.61416525573065,
         "rsi_estado": "Neutral",
@@ -18074,19 +18130,26 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 399.7900085449219,
+          "precio_predicho": 401.1918841505406,
+          "error_pct": 0.3506529867319601,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 401.1918841505406,
         "cambio_diario_pct": 0.3506529867319601,
         "cambio_acumulado_pct": 0.3506529867319601,
         "tendencia": "sube"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 399.7900085449219,
-        "rsi": 69.5017588132022,
+        "rsi": 69.50175881320686,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": 14.452760074677299,
         "tendencia_20d_pct": 27.739584138796307,
@@ -18103,9 +18166,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Bajo",
-        "macd_valor": 13.877406849383533,
+        "macd_valor": 13.877406849381998,
         "macd_estado": "Alcista",
-        "bollinger_posicion_pct": 104.05766152504484,
+        "bollinger_posicion_pct": 104.05766152504208,
         "bollinger_zona": "Resistencia"
       }
     },
@@ -20086,17 +20149,24 @@
           "precio_predicho": null,
           "error_pct": null,
           "acierto": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "precio_real": 59.20000076293945,
+          "precio_predicho": 59.268101089259495,
+          "error_pct": 0.11503433351756766,
+          "acierto": 1.0
         }
       ],
       "prediccion_manana": {
-        "fecha_prediccion": "2026-12-23",
+        "fecha_prediccion": "2026-12-24",
         "precio_predicho": 59.268101089259495,
         "cambio_diario_pct": 0.11503433351756766,
         "cambio_acumulado_pct": 0.11503433351756766,
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "precio_actual": 59.20000076293945,
         "rsi": 49.2582853824736,
         "rsi_estado": "Neutral",
@@ -20117,7 +20187,7 @@
         "volumen_estado": "Bajo",
         "macd_valor": -2.7335002642912727,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 66.96140190096664,
+        "bollinger_posicion_pct": 66.9614019009735,
         "bollinger_zona": "Neutral"
       }
     }
