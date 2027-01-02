@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-01T03:55:40.637802+00:00",
+  "ultima_actualizacion": "2027-01-02T03:37:02.226686+00:00",
   "empresas": [
     {
       "ticker": "AAPL",
@@ -2034,6 +2034,13 @@
           "precio_predicho": 339.65647232661337,
           "error_pct": 0.6896765324624777,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 337.3299865722656,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -2044,9 +2051,9 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 337.3299865722656,
-        "rsi": 44.10469240930011,
+        "rsi": 44.104692420416185,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -2.412713435211618,
         "tendencia_20d_pct": -2.7447079036258684,
@@ -2063,9 +2070,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -1.5421982633588982,
+        "macd_valor": -1.5421982631489186,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 37.95511695573247,
+        "bollinger_posicion_pct": 37.95511695574594,
         "bollinger_zona": "Neutral"
       }
     },
@@ -4102,6 +4109,13 @@
           "precio_predicho": 461.69352761532014,
           "error_pct": 0.9585467363776006,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 457.30999755859375,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -4112,9 +4126,9 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 457.30999755859375,
-        "rsi": 45.24314756089693,
+        "rsi": 45.24314755949105,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -1.9973013365395005,
         "tendencia_20d_pct": -2.098004345934278,
@@ -4131,9 +4145,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -7.0558973457946195,
+        "macd_valor": -7.055897343555728,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 58.45671315187141,
+        "bollinger_posicion_pct": 58.45671315186347,
         "bollinger_zona": "Neutral"
       }
     },
@@ -6170,6 +6184,13 @@
           "precio_predicho": 136.58782089970234,
           "error_pct": 1.2887020523029888,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 134.85000610351562,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -6180,9 +6201,9 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 134.85000610351562,
-        "rsi": 42.57651973611529,
+        "rsi": 42.57651973606469,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -4.921381680480767,
         "tendencia_20d_pct": -10.440327061187975,
@@ -6199,9 +6220,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -5.491031491436331,
+        "macd_valor": -5.491031491426725,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 50.54208237642843,
+        "bollinger_posicion_pct": 50.54208237642853,
         "bollinger_zona": "Neutral"
       }
     },
@@ -8238,6 +8259,13 @@
           "precio_predicho": 282.0328964106049,
           "error_pct": 0.2783631682150776,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 281.25,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -8248,9 +8276,9 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 281.25,
-        "rsi": 46.747794749309016,
+        "rsi": 46.747794742123645,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -3.9807461391997876,
         "tendencia_20d_pct": -3.5113654733177935,
@@ -8267,9 +8295,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -0.884370989876345,
+        "macd_valor": -0.8843709832038371,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 49.1356420284766,
+        "bollinger_posicion_pct": 49.135642028478024,
         "bollinger_zona": "Neutral"
       }
     },
@@ -10306,6 +10334,13 @@
           "precio_predicho": 272.117628623654,
           "error_pct": 0.7768460467109822,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 270.0199890136719,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -10316,7 +10351,7 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 270.0199890136719,
         "rsi": 57.923346817788,
         "rsi_estado": "Neutral",
@@ -12374,6 +12409,13 @@
           "precio_predicho": 708.1751753489922,
           "error_pct": 0.7175302477698331,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 703.1300048828125,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -12384,9 +12426,9 @@
         "tendencia": "sube"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 703.1300048828125,
-        "rsi": 56.33561191303487,
+        "rsi": 56.335611918961106,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -4.5814177278181125,
         "tendencia_20d_pct": 12.136455857146181,
@@ -12403,9 +12445,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Normal",
-        "macd_valor": 21.38617769367488,
+        "macd_valor": 21.386177642454754,
         "macd_estado": "Alcista",
-        "bollinger_posicion_pct": 61.11659843485665,
+        "bollinger_posicion_pct": 61.11659843485167,
         "bollinger_zona": "Neutral"
       }
     },
@@ -14442,6 +14484,13 @@
           "precio_predicho": 341.1501118398283,
           "error_pct": 0.607542400007827,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 339.0899963378906,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -14452,9 +14501,9 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 339.0899963378906,
-        "rsi": 43.963973318277915,
+        "rsi": 43.96397331817409,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -2.5911319391089647,
         "tendencia_20d_pct": -9.547661010326316,
@@ -14471,9 +14520,9 @@
         "tamano_posicion": "0%",
         "riesgo_por_trade": "No operar",
         "volumen_estado": "Bajo",
-        "macd_valor": -6.465466981557597,
+        "macd_valor": -6.465466981509849,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 42.31836328649698,
+        "bollinger_posicion_pct": 42.318363286499874,
         "bollinger_zona": "Neutral"
       }
     },
@@ -16510,6 +16559,13 @@
           "precio_predicho": 386.8688387807416,
           "error_pct": 0.8003157854789165,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 389.989990234375,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -16520,7 +16576,7 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 389.989990234375,
         "rsi": 53.5441324207796,
         "rsi_estado": "Neutral",
@@ -18578,6 +18634,13 @@
           "precio_predicho": 395.9372708699831,
           "error_pct": 2.3490408745232982,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 386.8500061035156,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -18588,9 +18651,9 @@
         "tendencia": "sube"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 386.8500061035156,
-        "rsi": 59.19811682054576,
+        "rsi": 59.198116835800626,
         "rsi_estado": "Neutral",
         "tendencia_5d_pct": -2.8942212555794664,
         "tendencia_20d_pct": 12.637641511227866,
@@ -18607,9 +18670,9 @@
         "tamano_posicion": "Moderada",
         "riesgo_por_trade": "2% del capital",
         "volumen_estado": "Bajo",
-        "macd_valor": 17.741667060735892,
+        "macd_valor": 17.741667059093743,
         "macd_estado": "Alcista",
-        "bollinger_posicion_pct": 67.07642394469586,
+        "bollinger_posicion_pct": 67.07642394469656,
         "bollinger_zona": "Neutral"
       }
     },
@@ -20646,6 +20709,13 @@
           "precio_predicho": 56.531772102411466,
           "error_pct": 1.8223552527120208,
           "acierto": 1.0
+        },
+        {
+          "fecha": "2027-01-02",
+          "precio_real": 55.52000045776367,
+          "precio_predicho": null,
+          "error_pct": null,
+          "acierto": null
         }
       ],
       "prediccion_manana": {
@@ -20656,7 +20726,7 @@
         "tendencia": "estable"
       },
       "estado_actual": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "precio_actual": 55.52000045776367,
         "rsi": 44.01048787528377,
         "rsi_estado": "Neutral",
@@ -20677,7 +20747,7 @@
         "volumen_estado": "Bajo",
         "macd_valor": -1.5525487831152134,
         "macd_estado": "Bajista",
-        "bollinger_posicion_pct": 40.26390325248519,
+        "bollinger_posicion_pct": 40.26390325248714,
         "bollinger_zona": "Neutral"
       }
     }
